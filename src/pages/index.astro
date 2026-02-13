@@ -1,17 +1,48 @@
 ---
-
+import "../styles/global.css";
+import Card from "../components/Card.astro";
+import Section from "../components/Section.astro";
 ---
 
 <html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="generator" content={Astro.generator} />
+    <title>Astro</title>
+  </head>
+  <body>
+    <h1>Astro</h1>
+    <img src="/billede.png" alt="" />
+    <Section title="Artists" link="/artists">
+      <Card title="Song Title" img="https://via.assets.so/album.png?id=1&q=95&w=360&h=360&fit=fill" shape="round" />
+      <Card title="Song Title 2" img="https://via.assets.so/album.png?id=2&q=95&w=360&h=360&fit=fill" shape="round" />
+      <Card title="Song Title 3" img="https://via.assets.so/album.png?id=3&q=95&w=360&h=360&fit=fill" shape="round" />
+      <Card title="Song Title 4" img="https://via.assets.so/album.png?id=4&q=95&w=360&h=360&fit=fill" shape="round" />
+      <Card title="Song Title 5" img="https://via.assets.so/album.png?id=5&q=95&w=360&h=360&fit=fill" shape="round" />
+    </Section>
+    <Section title="Albums" link="/albums">
+      <Card title="Song Title" img="https://via.assets.so/album.png?id=1&q=95&w=360&h=360&fit=fill" explicit />
+      <Card title="Song Title 2" img="https://via.assets.so/album.png?id=2&q=95&w=360&h=360&fit=fill" />
+      <Card title="Song Title 3" img="https://via.assets.so/album.png?id=3&q=95&w=360&h=360&fit=fill" explicit />
+      <Card title="Song Title 4" img="https://via.assets.so/album.png?id=4&q=95&w=360&h=360&fit=fill" />
+      <Card title="Song Title 5" img="https://via.assets.so/album.png?id=5&q=95&w=360&h=360&fit=fill" />
+    </Section>
+    <Section title="Albums" link="/albums">
+      <Card title="Song Title" img="https://via.assets.so/album.png?id=1&q=95&w=360&h=360&fit=fill" />
+      <Card title="Song Title 2" img="https://via.assets.so/album.png?id=2&q=95&w=360&h=360&fit=fill" />
+      <Card title="Song Title 3" img="https://via.assets.so/album.png?id=3&q=95&w=360&h=360&fit=fill" />
+      <Card title="Song Title 4" img="https://via.assets.so/album.png?id=4&q=95&w=360&h=360&fit=fill" />
+      <Card title="Song Title 5" img="https://via.assets.so/album.png?id=5&q=95&w=360&h=360&fit=fill" />
+    </Section>
+    <Section title="Albums" link="/albums">
+      <Card title="Song Title" img="https://via.assets.so/album.png?id=1&q=95&w=360&h=360&fit=fill" />
+      <Card title="Song Title 2" img="https://via.assets.so/album.png?id=2&q=95&w=360&h=360&fit=fill" />
+      <Card title="Song Title 3" img="https://via.assets.so/album.png?id=3&q=95&w=360&h=360&fit=fill" />
+      <Card title="Song Title 4" img="https://via.assets.so/album.png?id=4&q=95&w=360&h=360&fit=fill" />
+      <Card title="Song Title 5" img="https://via.assets.so/album.png?id=5&q=95&w=360&h=360&fit=fill" />
+    </Section>
+  </body>
 </html>
